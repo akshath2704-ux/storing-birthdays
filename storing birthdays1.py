@@ -1,0 +1,10 @@
+zaid="19.4.2012"
+kevin="27.4.2012"
+roshan="17.7.2012"
+taneesh="23.7.2012"
+goutham="1.1.2012"
+print("zaid",zaid)
+print("kevin",kevin)
+print("roshan",roshan)
+print("taneesh",taneesh)
+print("goutham",goutham)
